@@ -1,0 +1,7 @@
+PLAGIARISM REPORT
+
+Similarity : 66.67%
+
+Matched Content:
+- data structures are important in computer science
+- python is widely used for software development

@@ -1,0 +1,3 @@
+Data structures are important in computer science.
+Algorithms improve efficiency.
+Python is widely used for software development.
